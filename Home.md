@@ -1,6 +1,9 @@
 Welcome to the Skill-Showing-Repo-Till-Date wiki!
 
- 4 Steps to run this website
+# Pre Requisite:- You Should have VS code Editor, Node and npm install in your PC.
+
+# 4 Steps to run this website
+
 1. Download the zip code, extract it.
 2. Open the extracted code folder and inside the open folder right click and click on open with VS Code.
 3. once the code gets opened in VS Code Editor, open a command line terminal and run the following commands:-
